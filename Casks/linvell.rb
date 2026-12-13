@@ -1,6 +1,6 @@
 cask "linvell" do
-  version "0.2.33"
-  sha256 "fc2ca41746adeb713a91f2ca89245c94a1e5521f3f84ed05c4ace80aa0d39e0a"
+  version "0.2.34"
+  sha256 "89cc926e4ce774ac9571b006997def097f1fcc0cb8e53ff19e414547076a1957"
 
   url "https://github.com/huluxiaohuowa/Linvell/releases/download/v#{version}/Linvell-#{version}-universal.zip"
   name "Linvell"
